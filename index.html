@@ -861,7 +861,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   flex-shrink: 0;
   margin-top: .15rem;
 }
-.loc__icon { width: 19px; height: 19px; color: var(--c-teal); }
+.loc__icon { width: 19px; height: 19px; color: var(--c-teal); display: block; }
 .loc__label {
   font-weight: 600;
   font-size: var(--fs-sm);
@@ -1025,6 +1025,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   height: 16px;
   flex-shrink: 0;
   opacity: .85;
+  display: block;
 }
 .footer__hours {
   font-size: var(--fs-xs);
@@ -1643,7 +1644,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
         </div>
 
         <div class="loc__block">
-          <div class="loc__icon-wrap"><i data-lucide="instagram" class="loc__icon"></i></div>
+          <div class="loc__icon-wrap"><svg class="loc__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></div>
           <div>
             <h4 class="loc__label">Instagram</h4>
             <a href="https://www.instagram.com/pilatesfisio.thuanybarbosa" target="_blank" rel="noopener" class="loc__link">@pilatesfisio.thuanybarbosa</a>
@@ -1782,7 +1783,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
           WhatsApp
         </a>
         <a href="https://www.instagram.com/pilatesfisio.thuanybarbosa" target="_blank" rel="noopener">
-          <i data-lucide="instagram" class="footer__icon"></i>
+          <svg class="footer__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
           Instagram
         </a>
         <p class="footer__hours">Seg–Sex · 06h–20h</p>
