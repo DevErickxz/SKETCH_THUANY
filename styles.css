@@ -1241,8 +1241,8 @@ ul {
 .footer__logo {
   width: 150px;
   height: auto;
-  filter: brightness(0) invert(1);
-  opacity: 0.9;
+  filter: none;
+  opacity: 1;
 }
 
 .footer__brand {
